@@ -1,0 +1,7 @@
+---
+- name: Setting which role to execute
+  hosts: webservers
+  become: true
+
+  roles:
+    - create_folder

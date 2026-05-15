@@ -1,0 +1,8 @@
+#SPDX-License-Identifier: MIT-0
+---
+# tasks file for create_folder
+- name: Create demo file
+  file:
+    path: /home/ubuntu/demo.txt
+    state: touch
+    mode: '0644'
